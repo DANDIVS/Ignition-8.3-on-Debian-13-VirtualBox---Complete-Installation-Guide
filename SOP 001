@@ -1,0 +1,14 @@
+SOP 001 – Create Virtual Machine
+Prerequisites
+Oracle VirtualBox installed
+Debian 13 ISO downloaded
+Minimum 70 GB free disk space
+Minimum 16 GB RAM on host
+VM Configuration
+Setting	Value
+CPUs	4
+RAM	8 GB
+Disk	60 GB Dynamic
+Network	NAT
+USB	USB 3.0
+Shared Folder	E_DRIVE
